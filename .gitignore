@@ -13,6 +13,22 @@ dist
 dist-ssr
 *.local
 
+# Private Vite configuration and local build/test output
+.env
+.env.*
+!.env.example
+!.env.*.example
+.vite/
+*.tsbuildinfo
+coverage/
+test-results/
+playwright-report/
+/.tmp/
+/artifacts/
+AI_CONTEXT*.md
+AI_RULES.md
+AGENTS.md
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
